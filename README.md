@@ -1,4 +1,4 @@
-# Retail Demand Forecast AIOps
+# Retail Demand Forecast
 
 소매점 판매 CSV를 업로드하면 LSTM 기반 수요예측과 운영 모니터링 지표를 함께 제공하는 FastAPI 대시보드입니다. 단순 예측값 출력에 그치지 않고 최근 오차율, 드리프트, 재학습 필요 여부까지 한 화면에서 확인할 수 있도록 구성했습니다.
 
